@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nusantara Heavy Cargo | Solusi Pengiriman Alat Berat & Kargo Muatan Besar</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#080d1a',
+                        },
+                        amber: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Industrial Scrollbar & Animations */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f59e0b;
+        }
+        .hero-overlay {
+            background: linear-gradient(90deg, rgba(8, 13, 26, 0.94) 0%, rgba(15, 23, 42, 0.85) 55%, rgba(15, 23, 42, 0.55) 100%);
+        }
+        .industrial-stripe {
+            background: repeating-linear-gradient(
+                -45deg,
+                #f59e0b,
+                #f59e0b 10px,
+                #0f172a 10px,
+                #0f172a 20px
+            );
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-amber-500 selection:text-navy-950">
+
+    <!-- ==================== 1. HEADER & NAVIGASI RESPONSIF ==================== -->
+    <header class="fixed w-full top-0 z-50 bg-navy-950/95 backdrop-blur-md border-b border-slate-800 shadow-lg">
+        <!-- Top Info Bar -->
+        <div class="hidden lg:block bg-navy-900 border-b border-slate-800/80 text-xs text-slate-300 py-2">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+                <div class="flex items-center space-x-6">
+                    <span><i class="fa-solid fa-phone-volume text-amber-500 mr-2"></i>Hotline 24/7: <strong class="text-white">021-8890-4500</strong></span>
+                    <span><i class="fa-solid fa-envelope text-amber-500 mr-2"></i>ops@nusantaraheavycargo.co.id</span>
+                    <span><i class="fa-solid fa-shield-halved text-amber-500 mr-2"></i>Izin Resmi Kemenhub & Asuransi Kargo Penuh</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="text-amber-400 font-medium"><i class="fa-solid fa-circle text-[8px] mr-1.5 animate-pulse"></i>Operasional Pelabuhan & Darat Aktif</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navbar -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo Perusahaan -->
+                <a href="#beranda" class="flex items-center space-x-3 group">
+                    <div class="w-11 h-11 bg-amber-500 rounded-lg flex items-center justify-center text-navy-950 font-black text-xl shadow-md group-hover:bg-amber-400 transition">
+                        <i class="fa-solid fa-truck-monster"></i>
+                    </div>
+                    <div>
+                        <span class="text-white font-extrabold text-lg sm:text-xl tracking-tight block leading-none">NUSANTARA</span>
+                        <span class="text-amber-500 font-bold text-xs tracking-widest uppercase">Heavy Cargo</span>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-slate-300">
+                    <a href="#beranda" class="hover:text-amber-400 transition">Beranda</a>
+                    <a href="#lacak" class="hover:text-amber-400 transition">Lacak Resi</a>
+                    <a href="#kalkulator" class="hover:text-amber-400 transition">Kalkulator Tarif</a>
+                    <a href="#layanan" class="hover:text-amber-400 transition">Layanan</a>
+                    <a href="#armada" class="hover:text-amber-400 transition">Armada</a>
+                    <a href="#kontak" class="hover:text-amber-400 transition">Kontak</a>
+                </nav>
+
+                <!-- CTA Button & Mobile Hamburger -->
+                <div class="flex items-center space-x-3">
+                    <button onclick="openQuoteModal('Penawaran Umum')" class="hidden sm:inline-flex items-center px-5 py-2.5 bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-sm rounded-lg shadow-lg shadow-amber-500/20 transition transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-file-invoice-dollar mr-2"></i> Minta Penawaran
+                    </button>
+                    <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-t border-slate-800 px-4 pt-3 pb-6 space-y-2">
+            <a href="#beranda" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-slate-800">Beranda</a>
+            <a href="#lacak" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Lacak Resi</a>
+            <a href="#kalkulator" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Kalkulator Tarif</a>
+            <a href="#layanan" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Layanan Utama</a>
+            <a href="#armada" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Katalog Armada</a>
+            <a href="#kontak" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Kontak</a>
+            <div class="pt-3">
+                <button onclick="openQuoteModal('Penawaran Umum')" class="w-full py-3 bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold rounded-lg text-center shadow">
+                    Minta Penawaran Sekarang
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="beranda" class="relative pt-28 pb-20 lg:pt-40 lg:pb-32 bg-navy-950 overflow-hidden">
+        <!-- Background Image dengan Fallback -->
+        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1920&q=80" 
+             onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/0f172a/f59e0b?text=Nusantara+Heavy+Cargo+Logistics';" 
+             alt="Armada Truk Kargo Berat dan Pelabuhan" 
+             class="absolute inset-0 w-full h-full object-cover object-center opacity-45">
+        <div class="hero-overlay absolute inset-0"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl">
+                <!-- Badge Industrial -->
+                <div class="inline-flex items-center space-x-2 bg-slate-800/90 border border-slate-700 rounded-full px-4 py-1.5 mb-6">
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+                    <span class="text-xs sm:text-sm font-semibold text-amber-400 tracking-wide uppercase">Spesialis Heavy Lift & Project Cargo Indonesia</span>
+                </div>
+
+                <!-- Headline Utama -->
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white leading-tight tracking-tight mb-6">
+                    Pengiriman <span class="text-amber-500">Alat Berat</span> & Muatan Berdimensi Besar Tanpa Batas.
+                </h1>
+
+                <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl">
+                    Solusi logistik terintegrasi jalur darat (Lowbed & Multi-Axle) maupun jalur laut (Kapal LCT & Roro) untuk proyek pertambangan, konstruksi, pembangkit listrik, dan industri berat ke seluruh pelosok Nusantara.
+                </p>
+
+                <!-- Tombol Cepat (CTA) -->
+                <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                    <a href="#kalkulator" class="inline-flex justify-center items-center px-7 py-4 bg-amber-500 hover:bg-amber-400 text-navy-950 font-extrabold rounded-xl text-base shadow-xl shadow-amber-500/25 transition transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-calculator mr-2.5"></i> Cek Estimasi Tarif
+                    </a>
+                    <a href="#lacak" class="inline-flex justify-center items-center px-7 py-4 bg-slate-800/90 hover:bg-slate-700 text-white border border-slate-600 font-bold rounded-xl text-base transition">
+                        <i class="fa-solid fa-location-crosshairs text-amber-400 mr-2.5"></i> Lacak Kiriman
+                    </a>
+                </div>
+
+                <!-- Statistik Kepercayaan -->
+                <div class="grid grid-cols-3 gap-4 sm:gap-8 pt-8 border-t border-slate-800">
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-black text-white">250<span class="text-amber-500">+</span></p>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">Ton Kapasitas Angkut</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-black text-white">38<span class="text-amber-500"> Prov</span></p>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">Jangkauan Pelabuhan & Site</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-black text-white">99.8<span class="text-amber-500">%</span></p>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">Zero Accident Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Bottom Industrial Hazard Accent -->
+        <div class="h-2 w-full industrial-stripe absolute bottom-0"></div>
+    </section>
+
+    <!-- ==================== 3. FITUR LACAK RESI INTERAKTIF ==================== -->
+    <section id="lacak" class="py-16 lg:py-24 bg-white border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="text-amber-600 font-bold text-sm uppercase tracking-wider">Real-Time Cargo Monitoring</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">Lacak Status Pengiriman Berat</h2>
+                <p class="text-slate-600 mt-2 max-w-xl mx-auto text-sm sm:text-base">Pantau posisi armada Lowbed Trailer, kapal LCT, dan progres bongkar muat kargo proyek Anda secara akurat.</p>
+            </div>
+
+            <!-- Box Pencarian Resi -->
+            <div class="bg-navy-900 rounded-2xl p-6 sm:p-8 shadow-2xl border border-slate-800">
+                <form id="tracking-form" class="flex flex-col sm:flex-row gap-3">
+                    <div class="relative flex-grow">
+                        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                            <i class="fa-solid fa-barcode text-amber-500 text-lg"></i>
+                        </div>
+                        <input type="text" id="tracking-input" placeholder="Masukkan Nomor Resi / Bill of Lading (Contoh: NHC-882910)" 
+                               class="w-full pl-12 pr-4 py-4 bg-slate-800 border border-slate-700 rounded-xl text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 font-mono uppercase tracking-wider" required>
+                    </div>
+                    <button type="submit" class="px-8 py-4 bg-amber-500 hover:bg-amber-400 text-navy-950 font-extrabold rounded-xl transition flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-magnifying-glass mr-2"></i> Lacak Sekarang
+                    </button>
+                </form>
+
+                <!-- Contoh Nomor Resi Siap Klik -->
+                <div class="mt-4 flex flex-wrap items-center gap-2 text-xs sm:text-sm text-slate-400">
+                    <span>Contoh Resi Simulasi:</span>
+                    <button type="button" onclick="quickTrack('NHC-882910')" class="px-3 py-1 bg-slate-800 hover:bg-slate-700 text-amber-400 font-mono rounded-lg border border-slate-700 transition cursor-pointer">
+                        NHC-882910 (Excavator - Balikpapan)
+                    </button>
+                    <button type="button" onclick="quickTrack('NHC-441205')" class="px-3 py-1 bg-slate-800 hover:bg-slate-700 text-amber-400 font-mono rounded-lg border border-slate-700 transition cursor-pointer">
+                        NHC-441205 (Transformer PLN - Makassar)
+                    </button>
+                </div>
+
+                <!-- Container Hasil Lacak Resi -->
+                <div id="tracking-result" class="mt-8 bg-slate-800/80 border border-slate-700 rounded-xl p-6 text-white">
+                    <!-- Diisi secara dinamis oleh JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. KALKULATOR ESTIMASI BIAYA KARGO ==================== -->
+    <section id="kalkulator" class="py-16 lg:py-24 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-amber-600 font-bold text-sm uppercase tracking-wider">Transparansi Anggaran Proyek</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">Kalkulator Estimasi Tarif Kargo Berat</h2>
+                <p class="text-slate-600 mt-2 max-w-2xl mx-auto">Hitung perkiraan biaya mobilisasi alat berat atau muatan berdimensi besar berdasarkan rute, moda transportasi, tonase, dan dimensi.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Form Input Kalkulator -->
+                <div class="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 shadow-lg border border-slate-200">
+                    <form id="cargo-calc-form" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Kota Asal -->
+                            <div>
+                                <label class="block text-sm font-bold text-navy-900 mb-2"><i class="fa-solid fa-location-dot text-amber-500 mr-1.5"></i>Kota / Pelabuhan Asal</label>
+                                <select id="calc-origin" class="w-full p-3.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-800 font-medium focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                                    <option value="Jakarta">Jakarta (Tanjung Priok / Cikarang)</option>
+                                    <option value="Surabaya">Surabaya (Tanjung Perak / Gresik)</option>
+                                    <option value="Medan">Medan (Belawan)</option>
+                                    <option value="Balikpapan">Balikpapan (Kariangau)</option>
+                                    <option value="Makassar">Makassar (Soekarno-Hatta)</option>
+                                    <option value="Semarang">Semarang (Tanjung Emas)</option>
+                                </select>
+                            </div>
+                            <!-- Kota Tujuan -->
+                            <div>
+                                <label class="block text-sm font-bold text-navy-900 mb-2"><i class="fa-solid fa-flag-checkered text-amber-500 mr-1.5"></i>Kota / Site Tujuan</label>
+                                <select id="calc-dest" class="w-full p-3.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-800 font-medium focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                                    <option value="Balikpapan" selected>Balikpapan / IKN (Kalimantan Timur)</option>
+                                    <option value="Surabaya">Surabaya (Jawa Timur)</option>
+                                    <option value="Makassar">Makassar / Morowali (Sulawesi)</option>
+                                    <option value="Medan">Medan / Pekanbaru (Sumatera)</option>
+                                    <option value="Jakarta">Jakarta / Banten (Jawa Barat)</option>
+                                    <option value="Sorong">Sorong / Timika (Papua)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Jenis Layanan / Moda -->
+                        <div>
+                            <label class="block text-sm font-bold text-navy-900 mb-2"><i class="fa-solid fa-truck-moving text-amber-500 mr-1.5"></i>Moda Transportasi & Armada</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="serviceMode" value="darat" class="peer sr-only" checked>
+                                    <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-amber-500 peer-checked:bg-amber-50/60 transition text-center">
+                                        <i class="fa-solid fa-trailer text-xl text-navy-900 mb-1"></i>
+                                        <p class="font-bold text-sm text-navy-900">Darat / Lowbed</p>
+                                        <p class="text-xs text-slate-500">Trailer & Multi-Axle</p>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="serviceMode" value="laut" class="peer sr-only">
+                                    <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-amber-500 peer-checked:bg-amber-50/60 transition text-center">
+                                        <i class="fa-solid fa-ship text-xl text-navy-900 mb-1"></i>
+                                        <p class="font-bold text-sm text-navy-900">Laut / LCT & Roro</p>
+                                        <p class="text-xs text-slate-500">Antar Pulau & Site</p>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="serviceMode" value="udara" class="peer sr-only">
+                                    <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-amber-500 peer-checked:bg-amber-50/60 transition text-center">
+                                        <i class="fa-solid fa-plane-departure text-xl text-navy-900 mb-1"></i>
+                                        <p class="font-bold text-sm text-navy-900">Udara / Charter</p>
+                                        <p class="text-xs text-slate-500">Heavy Cargo Freighter</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Berat Muatan (Ton) -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="calc-weight" class="text-sm font-bold text-navy-900"><i class="fa-solid fa-weight-hanging text-amber-500 mr-1.5"></i>Berat Total Muatan (Ton)</label>
+                                <span id="weight-badge" class="px-3 py-1 bg-navy-900 text-amber-400 font-bold text-sm rounded-lg">25 Ton</span>
+                            </div>
+                            <input type="range" id="calc-weight" min="5" max="150" step="1" value="25" class="w-full h-2.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-amber-500">
+                            <div class="flex justify-between text-xs text-slate-400 mt-1">
+                                <span>5 Ton</span>
+                                <span>50 Ton</span>
+                                <span>100 Ton</span>
+                                <span>150 Ton</span>
+                            </div>
+                        </div>
+
+                        <!-- Dimensi Muatan (P x L x T dalam Meter) -->
+                        <div>
+                            <label class="block text-sm font-bold text-navy-900 mb-2"><i class="fa-solid fa-ruler-combined text-amber-500 mr-1.5"></i>Dimensi Unit / Kargo (Meter)</label>
+                            <div class="grid grid-cols-3 gap-3">
+                                <div>
+                                    <span class="text-xs text-slate-500 block mb-1">Panjang (m)</span>
+                                    <input type="number" id="dim-length" value="9.5" step="0.1" min="1" max="40" class="w-full p-3 bg-slate-50 border border-slate-300 rounded-xl font-semibold text-navy-900">
+                                </div>
+                                <div>
+                                    <span class="text-xs text-slate-500 block mb-1">Lebar (m)</span>
+                                    <input type="number" id="dim-width" value="3.2" step="0.1" min="1" max="12" class="w-full p-3 bg-slate-50 border border-slate-300 rounded-xl font-semibold text-navy-900">
+                                </div>
+                                <div>
+                                    <span class="text-xs text-slate-500 block mb-1">Tinggi (m)</span>
+                                    <input type="number" id="dim-height" value="3.4" step="0.1" min="1" max="10" class="w-full p-3 bg-slate-50 border border-slate-300 rounded-xl font-semibold text-navy-900">
+                                </div>
+                            </div>
+                            <p id="oversize-warning" class="text-xs text-amber-600 font-medium mt-2 hidden">
+                                <i class="fa-solid fa-triangle-exclamation mr-1"></i> Muatan terdeteksi Over-Dimension (memerlukan pengawalan Patwal & izin khusus).
+                            </p>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 bg-navy-900 hover:bg-navy-800 text-white font-bold rounded-xl shadow-lg transition flex items-center justify-center">
+                            <i class="fa-solid fa-calculator text-amber-400 mr-2"></i> Hitung Ulang Estimasi Biaya
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Hasil Estimasi Biaya -->
+                <div class="lg:col-span-5 bg-navy-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl border border-slate-800 sticky top-24">
+                    <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-6">
+                        <div>
+                            <span class="text-xs uppercase tracking-wider text-amber-400 font-bold">Ringkasan Estimasi</span>
+                            <h3 class="text-xl font-extrabold mt-0.5" id="res-route">Jakarta &rarr; Balikpapan</h3>
+                        </div>
+                        <div class="w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center text-amber-500 text-xl">
+                            <i class="fa-solid fa-file-invoice"></i>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 text-sm">
+                        <div class="flex justify-between py-2 border-b border-slate-800/80">
+                            <span class="text-slate-400">Moda Layanan</span>
+                            <span class="font-bold text-white" id="res-mode">Darat / Lowbed Trailer</span>
+                        </div>
+                        <div class="flex justify-between py-2 border-b border-slate-800/80">
+                            <span class="text-slate-400">Berat & Volume Kargo</span>
+                            <span class="font-bold text-white" id="res-specs">25 Ton (103.4 m&sup3;)</span>
+                        </div>
+                        <div class="flex justify-between py-2 border-b border-slate-800/80">
+                            <span class="text-slate-400">Rekomendasi Armada</span>
+                            <span class="font-bold text-amber-400" id="res-fleet">Lowbed Trailer 3 Axle (40T)</span>
+                        </div>
+                        <div class="flex justify-between py-2 border-b border-slate-800/80">
+                            <span class="text-slate-400">Estimasi Waktu Tempuh</span>
+                            <span class="font-bold text-emerald-400" id="res-eta">5 - 7 Hari Kerja</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 p-5 bg-slate-800/90 rounded-xl border border-slate-700">
+                        <span class="text-xs text-slate-400 block">Perkiraan Total Biaya Pengiriman:</span>
+                        <div class="text-2xl sm:text-3xl font-black text-amber-400 mt-1" id="res-price">Rp 68.500.000</div>
+                        <p class="text-[11px] text-slate-400 mt-2 leading-relaxed">
+                            *Sudah termasuk biaya BBM, operator bersertifikat, lashing standar, dan survei rute awal. Belum termasuk PPN 11% & asuransi kargo opsional.
+                        </p>
+                    </div>
+
+                    <button onclick="bookFromCalculator()" class="mt-6 w-full py-4 bg-amber-500 hover:bg-amber-400 text-navy-950 font-extrabold rounded-xl shadow-lg transition flex items-center justify-center">
+                        <i class="fa-solid fa-paper-plane mr-2"></i> Kunci Tarif & Minta Penawaran Resmi
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. LAYANAN UTAMA ==================== -->
+    <section id="layanan" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-amber-600 font-bold text-sm uppercase tracking-wider">Keahlian Kami</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">Layanan Logistik & Kargo Berat</h2>
+                </div>
+                <p class="text-slate-600 mt-3 md:mt-0 max-w-md text-sm sm:text-base">
+                    Ditangani oleh tim engineering dan operator bersertifikat K3 Migas & Pertambangan untuk menjamin keamanan muatan bernilai tinggi.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="group bg-slate-50 hover:bg-navy-900 rounded-2xl p-7 border border-slate-200 hover:border-navy-800 transition duration-300 shadow-sm hover:shadow-xl">
+                    <div class="w-14 h-14 bg-amber-500/15 group-hover:bg-amber-500 text-amber-600 group-hover:text-navy-950 rounded-xl flex items-center justify-center text-2xl mb-6 transition">
+                        <i class="fa-solid fa-tractor"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 group-hover:text-white mb-3 transition">Pengiriman Alat Berat</h3>
+                    <p class="text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed mb-5 transition">
+                        Mobilisasi Excavator, Bulldozer, Wheel Loader, Motor Grader, Crane, dan Dump Truck (HD) antar kota maupun antar pulau secara door-to-door.
+                    </p>
+                    <button onclick="openQuoteModal('Pengiriman Alat Berat')" class="text-sm font-bold text-amber-600 group-hover:text-amber-400 inline-flex items-center">
+                        Konsultasi Unit <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group bg-slate-50 hover:bg-navy-900 rounded-2xl p-7 border border-slate-200 hover:border-navy-800 transition duration-300 shadow-sm hover:shadow-xl">
+                    <div class="w-14 h-14 bg-amber-500/15 group-hover:bg-amber-500 text-amber-600 group-hover:text-navy-950 rounded-xl flex items-center justify-center text-2xl mb-6 transition">
+                        <i class="fa-solid fa-industry"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 group-hover:text-white mb-3 transition">Project Cargo & Oversized</h3>
+                    <p class="text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed mb-5 transition">
+                        Penanganan kargo ekstra panjang dan berat seperti Transformer PLN, Turbin Pembangkit, Boiler, Girder Jembatan, dan Tangki Industri.
+                    </p>
+                    <button onclick="openQuoteModal('Project Cargo & Oversized Load')" class="text-sm font-bold text-amber-600 group-hover:text-amber-400 inline-flex items-center">
+                        Survei Rute <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group bg-slate-50 hover:bg-navy-900 rounded-2xl p-7 border border-slate-200 hover:border-navy-800 transition duration-300 shadow-sm hover:shadow-xl">
+                    <div class="w-14 h-14 bg-amber-500/15 group-hover:bg-amber-500 text-amber-600 group-hover:text-navy-950 rounded-xl flex items-center justify-center text-2xl mb-6 transition">
+                        <i class="fa-solid fa-ferry"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 group-hover:text-white mb-3 transition">Sewa Kapal LCT & Tongkang</h3>
+                    <p class="text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed mb-5 transition">
+                        Layanan charter Landing Craft Tank (LCT) dan Tug & Barge (Freight Charter / Time Charter) untuk akses langsung ke jetty tambang & pulau terpencil.
+                    </p>
+                    <button onclick="openQuoteModal('Sewa Kapal LCT / Tongkang')" class="text-sm font-bold text-amber-600 group-hover:text-amber-400 inline-flex items-center">
+                        Cek Jadwal Kapal <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="group bg-slate-50 hover:bg-navy-900 rounded-2xl p-7 border border-slate-200 hover:border-navy-800 transition duration-300 shadow-sm hover:shadow-xl">
+                    <div class="w-14 h-14 bg-amber-500/15 group-hover:bg-amber-500 text-amber-600 group-hover:text-navy-950 rounded-xl flex items-center justify-center text-2xl mb-6 transition">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 group-hover:text-white mb-3 transition">Logistik Tambang & Konstruksi</h3>
+                    <p class="text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed mb-5 transition">
+                        Supply chain terpadu untuk proyek smelter, pertambangan batubara/nikel, infrastruktur jalan tol, dan EPC dengan sistem manajemen risiko ketat.
+                    </p>
+                    <button onclick="openQuoteModal('Logistik Pertambangan & Konstruksi')" class="text-sm font-bold text-amber-600 group-hover:text-amber-400 inline-flex items-center">
+                        Ajukan Kontrak <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. KATALOG ARMADA BERAT (FLEET SHOWCASE) ==================== -->
+    <section id="armada" class="py-16 lg:py-24 bg-navy-950 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="text-amber-400 font-bold text-sm uppercase tracking-wider">Kesiapan Operasional</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-2">Katalog Armada Heavy Duty</h2>
+                <p class="text-slate-400 mt-2 max-w-2xl mx-auto">Seluruh unit armada kami menjalani inspeksi berkala, dilengkapi GPS satelit, serta dioperasikan oleh pengemudi dan kru berpengalaman.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7">
+                <!-- Armada 1 -->
+                <div class="bg-navy-900 rounded-2xl overflow-hidden border border-slate-800 flex flex-col justify-between hover:border-amber-500/60 transition">
+                    <div>
+                        <div class="relative h-48 bg-slate-800 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.onerror=null;this.src='https://placehold.co/800x500/1e293b/f59e0b?text=Lowbed+Trailer+40-80+Ton';" 
+                                 alt="Lowbed Trailer" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-navy-950 text-xs font-extrabold px-3 py-1 rounded-full">40 - 80 TON</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-white">Lowbed Trailer (3 & 4 Axle)</h3>
+                            <p class="text-xs text-slate-400 mt-1 mb-4">Ideal untuk Excavator PC200-PC800, Bulldozer, dan mesin pabrik tinggi.</p>
+                            <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-800 pt-4">
+                                <li class="flex justify-between"><span class="text-slate-400">Kapasitas Maks:</span> <strong class="text-amber-400">80 Ton</strong></li>
+                                <li class="flex justify-between"><span class="text-slate-400">Panjang Deck:</span> <strong>9 - 14 Meter</strong></li>
+                                <li class="flex justify-between"><span class="text-slate-400">Tinggi Deck:</span> <strong>0.85 Meter</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button onclick="openQuoteModal('Sewa Armada: Lowbed Trailer 40-80 Ton')" class="w-full py-3 bg-slate-800 hover:bg-amber-500 text-white hover:text-navy-950 font-bold text-sm rounded-xl border border-slate-700 hover:border-amber-500 transition">
+                            Pesan Armada Ini
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Armada 2 -->
+                <div class="bg-navy-900 rounded-2xl overflow-hidden border border-slate-800 flex flex-col justify-between hover:border-amber-500/60 transition">
+                    <div>
+                        <div class="relative h-48 bg-slate-800 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.onerror=null;this.src='https://placehold.co/800x500/1e293b/f59e0b?text=Multi-Axle+Transporter';" 
+                                 alt="Multi-Axle Transporter" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-navy-950 text-xs font-extrabold px-3 py-1 rounded-full">100 - 250+ TON</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-white">Multi-Axle Hydraulic Modular</h3>
+                            <p class="text-xs text-slate-400 mt-1 mb-4">Khusus kargo super berat seperti Trafo PLTU, Turbin, dan Reaktor Kilang.</p>
+                            <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-800 pt-4">
+                                <li class="flex justify-between"><span class="text-slate-400">Kapasitas Maks:</span> <strong class="text-amber-400">250+ Ton</strong></li>
+                                <li class="flex justify-between"><span class="text-slate-400">Konfigurasi:</span> <strong>8 - 16 Axle Lines</strong></li>
+                                <li class="flex justify-between"><span class="text-slate-400">Suspensi:</span> <strong>Hydraulic Steering</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button onclick="openQuoteModal('Sewa Armada: Multi-Axle Transporter')" class="w-full py-3 bg-slate-800 hover:bg-amber-500 text-white hover:text-navy-950 font-bold text-sm rounded-xl border border-slate-700 hover:border-amber-500 transition">
+                            Pesan Armada Ini
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Armada 3 -->
+                <div class="bg-navy-900 rounded-2xl overflow-hidden border border-slate-800 flex flex-col justify-between hover:border-amber-500/60 transition">
+                    <div>
+                        <div class="relative h-48 bg-slate-800 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.onerror=null;this.src='https://placehold.co/800x500/1e293b/f59e0b?text=Kapal+LCT+1000-2500+DWT';" 
+                                 alt="Kapal LCT" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-navy-950 text-xs font-extrabold px-3 py-1 rounded-full">1000 - 2500 DWT</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-white">Kapal LCT (Landing Craft Tank)</h3>
+                            <p class="text-xs text-slate-400 mt-1 mb-4">Pengiriman alat berat dan material konstruksi langsung ke pantai/jetty site.</p>
+                            <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-800 pt-4">
+                                <li class="flex justify-between"><span class="text-slate-400">Kapasitas Muat:</span> <strong class="text-amber-400">1.000 - 2.500 DWT</strong></li>
+                                <li class="flex justify-between"><span class="text-slate-400">Ramp Door:</span> <strong>Heavy Duty Hydraulic</strong></li>
+                                <li class="flex justify-between"><span class="text-slate-400">Jangkauan:</span> <strong>Seluruh Perairan RI</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button onclick="openQuoteModal('Sewa Armada: Kapal LCT 1000-2500 DWT')" class="w-full py-3 bg-slate-800 hover:bg-amber-500 text-white hover:text-navy-950 font-bold text-sm rounded-xl border border-slate-700 hover:border-amber-500 transition">
+                            Pesan Armada Ini
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Armada 4 -->
+                <div class="bg-navy-900 rounded-2xl overflow-hidden border border-slate-800 flex flex-col justify-between hover:border-amber-500/60 transition">
+                    <div>
+                        <div class="relative h-48 bg-slate-800 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1591768793355-74d04bb6608f?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.onerror=null;this.src='https://placehold.co/800x500/1e293b/f59e0b?text=Tronton+Wingbox+%26+Flatbed';" 
+                                 alt="Tronton Wingbox" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-navy-950 text-xs font-extrabold px-3 py-1 rounded-full">15 - 30 TON</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-white">Tronton Wingbox & Flatbed</h3>
+                            <p class="text-xs text-slate-400 mt-1 mb-4">Pengangkutan sparepart tambang, baja konstruksi, pipa, dan kargo palet besar.</p>
+                            <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-800 pt-4">
+                                <li class="flex justify-between"><span class="text-slate-400">Kapasitas Maks:</span> <strong class="text-amber-400">30 Ton</strong></li>
+                                <li class="flex justify-between"><span class="text-slate-400">Panjang Bak:</span> <strong>9.4 Meter</strong></li>
+                                <li class="flex justify-between"><span class="text-slate-400">Akses Muat:</span> <strong>Buka Samping Penuh</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button onclick="openQuoteModal('Sewa Armada: Tronton Wingbox & Flatbed')" class="w-full py-3 bg-slate-800 hover:bg-amber-500 text-white hover:text-navy-950 font-bold text-sm rounded-xl border border-slate-700 hover:border-amber-500 transition">
+                            Pesan Armada Ini
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. SECTION KONTAK & KONSULTASI PROYEK ==================== -->
+    <section id="kontak" class="py-16 lg:py-24 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <!-- Info Kontak -->
+                <div class="lg:col-span-5 bg-navy-900 text-white p-8 sm:p-10 flex flex-col justify-between">
+                    <div>
+                        <span class="text-amber-400 font-bold text-xs uppercase tracking-wider">Hubungi Tim Engineering Kami</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold mt-2 mb-4">Siap Mendukung Proyek Berat Anda</h2>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-8">
+                            Diskusikan kebutuhan dimensi muatan, survei jalur, hingga jadwal keberangkatan kapal LCT bersama spesialis logistik kami.
+                        </p>
+
+                        <div class="space-y-5 text-sm">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center text-amber-500 shrink-0">
+                                    <i class="fa-solid fa-building"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white">Kantor Pusat & Pool Armada</p>
+                                    <p class="text-slate-400 mt-0.5">Jl. Raya Cakung Cilincing Km. 4, Kawasan Industri Marunda, Jakarta Utara 14140</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center text-amber-500 shrink-0">
+                                    <i class="fa-solid fa-headset"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white">Telepon & WhatsApp Operasional</p>
+                                    <p class="text-slate-400 mt-0.5">+62 21 8890 4500 / +62 811 9900 8822</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center text-amber-500 shrink-0">
+                                    <i class="fa-solid fa-envelope-open-text"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white">Email Penawaran & Tender</p>
+                                    <p class="text-slate-400 mt-0.5">rfq@nusantaraheavycargo.co.id</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 pt-6 border-t border-slate-800">
+                        <p class="text-xs text-slate-400">Cabang Operasional: <span class="text-white font-medium">Surabaya • Balikpapan • Makassar • Medan • Sorong</span></p>
+                    </div>
+                </div>
+
+                <!-- Form Kontak Langsung -->
+                <div class="lg:col-span-7 p-8 sm:p-10">
+                    <h3 class="text-xl font-extrabold text-navy-900 mb-6">Kirim Pertanyaan atau Permintaan Survei</h3>
+                    <form id="contact-form" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Nama Lengkap *</label>
+                                <input type="text" required placeholder="Budi Santoso" class="w-full p-3.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Nama Perusahaan *</label>
+                                <input type="text" required placeholder="PT Konstruksi Jaya Abadi" class="w-full p-3.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Nomor WhatsApp / Telepon *</label>
+                                <input type="tel" required placeholder="0812-3456-7890" class="w-full p-3.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Email Perusahaan *</label>
+                                <input type="email" required placeholder="budi@perusahaan.co.id" class="w-full p-3.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Detail Kargo & Rute Pengiriman *</label>
+                            <textarea rows="4" required placeholder="Tuliskan jenis alat berat/kargo, perkiraan tonase, serta lokasi penjemputan dan tujuan..." class="w-full p-3.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none"></textarea>
+                        </div>
+                        <button type="submit" class="px-8 py-4 bg-amber-500 hover:bg-amber-400 text-navy-950 font-extrabold rounded-xl shadow-lg transition inline-flex items-center">
+                            <i class="fa-solid fa-paper-plane mr-2"></i> Kirim Pesan Sekarang
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. FOOTER LENGKAP ==================== -->
+    <footer class="bg-navy-950 text-slate-400 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <!-- Brand & Legalitas -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-amber-500 rounded-lg flex items-center justify-center text-navy-950 font-black text-lg">
+                            <i class="fa-solid fa-truck-monster"></i>
+                        </div>
+                        <div>
+                            <span class="text-white font-extrabold text-lg block leading-none">NUSANTARA</span>
+                            <span class="text-amber-500 font-bold text-xs tracking-widest uppercase">Heavy Cargo</span>
+                        </div>
+                    </div>
+                    <p class="text-sm leading-relaxed mb-4">
+                        PT Nusantara Heavy Cargo Logistik adalah mitra terpercaya pengiriman alat berat, kargo proyek berdimensi besar, dan sewa kapal LCT di seluruh Indonesia.
+                    </p>
+                    <div class="text-xs text-slate-500 space-y-1">
+                        <p><strong class="text-slate-300">SIUJPT:</strong> 551.2/1094/DISHUB-JKT</p>
+                        <p><strong class="text-slate-300">Sertifikasi:</strong> ISO 9001:2015 & ISO 45001 (K3)</p>
+                    </div>
+                </div>
+
+                <!-- Tautan Cepat -->
+                <div>
+                    <h4 class="text-white font-bold uppercase text-sm tracking-wider mb-4">Navigasi Cepat</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#beranda" class="hover:text-amber-400 transition">Beranda</a></li>
+                        <li><a href="#lacak" class="hover:text-amber-400 transition">Lacak Resi Pengiriman</a></li>
+                        <li><a href="#kalkulator" class="hover:text-amber-400 transition">Kalkulator Estimasi Tarif</a></li>
+                        <li><a href="#layanan" class="hover:text-amber-400 transition">Layanan Kargo Berat</a></li>
+                        <li><a href="#armada" class="hover:text-amber-400 transition">Spesifikasi Armada</a></li>
+                    </ul>
+                </div>
+
+                <!-- Layanan Spesialis -->
+                <div>
+                    <h4 class="text-white font-bold uppercase text-sm tracking-wider mb-4">Layanan Spesialis</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#layanan" class="hover:text-amber-400 transition">Mobilisasi Excavator & Bulldozer</a></li>
+                        <li><a href="#layanan" class="hover:text-amber-400 transition">Heavy Lift & Multi-Axle</a></li>
+                        <li><a href="#layanan" class="hover:text-amber-400 transition">Charter Kapal LCT & Tongkang</a></li>
+                        <li><a href="#layanan" class="hover:text-amber-400 transition">Pengawalan & Perizinan Oversize</a></li>
+                        <li><a href="#layanan" class="hover:text-amber-400 transition">Logistik Proyek Smelter & Tambang</a></li>
+                    </ul>
+                </div>
+
+                <!-- Jam Operasional -->
+                <div>
+                    <h4 class="text-white font-bold uppercase text-sm tracking-wider mb-4">Pusat Kontrol Operasi</h4>
+                    <p class="text-sm mb-3">Tim Monitoring & Dispatch kami beroperasi 24 jam sehari untuk memastikan jadwal kapal dan konvoi darat berjalan tepat waktu.</p>
+                    <div class="p-4 bg-navy-900 rounded-xl border border-slate-800 text-xs">
+                        <p class="text-amber-400 font-bold mb-1"><i class="fa-solid fa-clock mr-1.5"></i>Layanan Darurat / Charter</p>
+                        <p class="text-white font-semibold">Senin - Minggu: 24 Jam Non-Stop</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800/80 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
+                <p>&copy; 2026 PT Nusantara Heavy Cargo Logistik. Hak Cipta Dilindungi Undang-Undang.</p>
+                <div class="flex space-x-5 mt-4 sm:mt-0 text-base">
+                    <a href="#kontak" class="hover:text-amber-400 transition" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#kontak" class="hover:text-amber-400 transition" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#kontak" class="hover:text-amber-400 transition" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL PERMINTAAN PENAWARAN (REQUEST A QUOTE) ==================== -->
+    <div id="quote-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-navy-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden animate-fadeIn">
+            <div class="bg-navy-900 px-6 py-4 flex justify-between items-center border-b border-slate-800">
+                <div class="flex items-center space-x-2.5">
+                    <i class="fa-solid fa-file-signature text-amber-500 text-lg"></i>
+                    <h3 class="text-white font-bold text-lg">Minta Penawaran Resmi (RFQ)</h3>
+                </div>
+                <button onclick="closeQuoteModal()" class="text-slate-400 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+
+            <form id="quote-form" class="p-6 space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Kategori Layanan / Armada</label>
+                    <input type="text" id="quote-subject" readonly class="w-full p-3 bg-amber-50 border border-amber-300 rounded-xl text-navy-900 font-bold text-sm">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Nama PIC *</label>
+                        <input type="text" required placeholder="Nama Anda" class="w-full p-3 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Perusahaan *</label>
+                        <input type="text" required placeholder="Nama PT / CV" class="w-full p-3 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">No. WhatsApp *</label>
+                        <input type="tel" required placeholder="0812xxxxxxxx" class="w-full p-3 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Rencana Tanggal Muat</label>
+                        <input type="date" class="w-full p-3 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Spesifikasi Muatan & Rute *</label>
+                    <textarea id="quote-details" rows="3" required placeholder="Contoh: 1 Unit Excavator Komatsu PC200 (20 Ton), Rute Jakarta ke Balikpapan..." class="w-full p-3 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none"></textarea>
+                </div>
+                <div class="pt-2 flex gap-3">
+                    <button type="button" onclick="closeQuoteModal()" class="w-1/3 py-3 bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold rounded-xl text-sm transition">
+                        Batal
+                    </button>
+                    <button type="submit" class="w-2/3 py-3 bg-amber-500 hover:bg-amber-400 text-navy-950 font-extrabold rounded-xl text-sm shadow-lg transition">
+                        Kirim Permintaan Penawaran
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== CUSTOM TOAST NOTIFICATION ==================== -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 hidden max-w-md bg-navy-900 text-white border-l-4 border-amber-500 rounded-xl shadow-2xl p-4 flex items-start space-x-3 transition-all">
+        <div class="text-amber-500 text-xl mt-0.5">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <div class="flex-1">
+            <h4 id="toast-title" class="font-bold text-sm text-white">Permintaan Terkirim</h4>
+            <p id="toast-message" class="text-xs text-slate-300 mt-1 leading-relaxed"></p>
+        </div>
+        <button onclick="hideToast()" class="text-slate-400 hover:text-white">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <!-- ==================== JAVASCRIPT INTERAKTIF ==================== -->
+    <script>
+        // 1. Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        // Tutup mobile menu saat link diklik
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // 2. Database Simulasi Lacak Resi (Shipment Tracking)
+        const shipmentDatabase = {
+            'NHC-882910': {
+                resi: 'NHC-882910',
+                cargo: '1 Unit Excavator Komatsu PC300-8 (32 Ton)',
+                dimension: '11.1m x 3.2m x 3.3m',
+                origin: 'Cikarang Dry Port, Bekasi',
+                destination: 'Site Tambang Loa Janan, Balikpapan',
+                fleet: 'Lowbed Trailer 3 Axle + Kapal LCT Bahari 04',
+                eta: '07 Des 2026, 14:00 WITA',
+                statusBadge: 'Dalam Transit Laut',
+                steps: [
+                    { title: 'Penjemputan & Lashing Unit', loc: 'Cikarang, Jawa Barat', time: '01 Des 2026 - 08:30 WIB', done: true },
+                    { title: 'Pemuatan ke Kapal LCT', loc: 'Pelabuhan Tanjung Priok, Jakarta', time: '02 Des 2026 - 19:15 WIB', done: true },
+                    { title: 'Transit Pelayaran Laut Jawa', loc: 'Selat Makassar (Menuju Kariangau)', time: '05 Des 2026 - Posisi Terkini', current: true, done: true },
+                    { title: 'Bongkar & Pengiriman Akhir ke Site', loc: 'Loa Janan, Kalimantan Timur', time: 'Estimasi 07 Des 2026', done: false }
+                ]
+            },
+            'NHC-441205': {
+                resi: 'NHC-441205',
+                cargo: '1 Unit Power Transformer PLN 60 MVA (68 Ton)',
+                dimension: '8.4m x 3.8m x 4.1m (Over-Dimension)',
+                origin: 'Kawasan Industri Gresik, Surabaya',
+                destination: 'Gardu Induk Tello, Makassar',
+                fleet: 'Multi-Axle 8 Lines + Kapal Roro Heavy',
+                eta: 'Terkirim & Serah Terima',
+                statusBadge: 'Selesai / Tiba di Tujuan',
+                steps: [
+                    { title: 'Survei Jalur & Penjemputan Pabrik', loc: 'Gresik, Jawa Timur', time: '25 Nov 2026 - 22:00 WIB', done: true },
+                    { title: 'Transit Pelabuhan Tanjung Perak', loc: 'Surabaya, Jawa Timur', time: '26 Nov 2026 - 14:00 WIB', done: true },
+                    { title: 'Sandar & Bongkar Pelabuhan', loc: 'Pelabuhan Soekarno-Hatta, Makassar', time: '29 Nov 2026 - 09:20 WITA', done: true },
+                    { title: 'Pengiriman Akhir & Berita Acara', loc: 'Gardu Induk Tello, Makassar', time: '30 Nov 2026 - 03:45 WITA', done: true }
+                ]
+            }
+        };
+
+        function renderTracking(resiCode) {
+            const code = resiCode.trim().toUpperCase();
+            const resultBox = document.getElementById('tracking-result');
+            const data = shipmentDatabase[code];
+
+            if (!data) {
+                resultBox.innerHTML = `
+                    <div class="flex items-center space-x-3 text-amber-400">
+                        <i class="fa-solid fa-circle-exclamation text-2xl"></i>
+                        <div>
+                            <p class="font-bold">Nomor Resi "${code}" Tidak Ditemukan</p>
+                            <p class="text-xs text-slate-300 mt-0.5">Silakan periksa kembali nomor Bill of Lading Anda atau klik contoh resi <strong>NHC-882910</strong> / <strong>NHC-441205</strong> di atas.</p>
+                        </div>
+                    </div>
+                `;
+                return;
+            }
+
+            let timelineHTML = data.steps.map((step, index) => {
+                const isLast = index === data.steps.length - 1;
+                const dotClass = step.current 
+                    ? 'bg-amber-500 ring-4 ring-amber-500/30 animate-pulse' 
+                    : (step.done ? 'bg-emerald-500' : 'bg-slate-600');
+                const textClass = step.done ? 'text-white' : 'text-slate-400';
+
+                return `
+                    <div class="relative flex items-start pb-6 ${isLast ? 'pb-0' : ''}">
+                        ${!isLast ? `<div class="absolute left-3 top-6 w-0.5 h-full ${step.done ? 'bg-emerald-500/50' : 'bg-slate-700'}"></div>` : ''}
+                        <div class="w-6 h-6 rounded-full ${dotClass} flex items-center justify-center shrink-0 z-10 mt-0.5">
+                            ${step.done && !step.current ? '<i class="fa-solid fa-check text-[10px] text-navy-950 font-bold"></i>' : '<div class="w-2 h-2 bg-navy-950 rounded-full"></div>'}
+                        </div>
+                        <div class="ml-4 flex-1">
+                            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
+                                <p class="font-bold text-sm ${textClass}">${step.title} ${step.current ? '<span class="ml-2 text-[10px] uppercase bg-amber-500 text-navy-950 px-2 py-0.5 rounded font-extrabold">Posisi Terkini</span>' : ''}</p>
+                                <span class="text-xs text-slate-400 font-mono mt-0.5 sm:mt-0">${step.time}</span>
+                            </div>
+                            <p class="text-xs text-slate-400 mt-0.5"><i class="fa-solid fa-location-dot text-amber-500 mr-1"></i>${step.loc}</p>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            resultBox.innerHTML = `
+                <div class="flex flex-col md:flex-row md:items-center justify-between border-b border-slate-700 pb-4 mb-6 gap-3">
+                    <div>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-xs font-mono text-slate-400">NO. RESI:</span>
+                            <span class="font-mono font-extrabold text-amber-400 text-lg">${data.resi}</span>
+                        </div>
+                        <h4 class="font-bold text-base sm:text-lg text-white mt-1">${data.cargo}</h4>
+                        <p class="text-xs text-slate-400">Dimensi: ${data.dimension} &bull; Armada: ${data.fleet}</p>
+                    </div>
+                    <div class="md:text-right">
+                        <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-amber-500/20 text-amber-400 border border-amber-500/40">
+                            ${data.statusBadge}
+                        </span>
+                        <p class="text-xs text-slate-300 mt-2">Estimasi Tiba: <strong class="text-white">${data.eta}</strong></p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-navy-900/70 p-3.5 rounded-lg border border-slate-700/70 mb-6 text-xs">
+                    <div><span class="text-slate-400 block">Asal Muat:</span><strong class="text-white">${data.origin}</strong></div>
+                    <div><span class="text-slate-400 block">Tujuan Akhir:</span><strong class="text-white">${data.destination}</strong></div>
+                </div>
+
+                <div class="mt-2">
+                    ${timelineHTML}
+                </div>
+            `;
+        }
+
+        function quickTrack(code) {
+            document.getElementById('tracking-input').value = code;
+            renderTracking(code);
+        }
+
+        document.getElementById('tracking-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const val = document.getElementById('tracking-input').value;
+            renderTracking(val);
+        });
+
+        // Tampilkan resi default saat halaman dimuat
+        renderTracking('NHC-882910');
+
+        // 3. Kalkulator Estimasi Biaya Kargo Berat
+        const cityDistances = {
+            'Jakarta-Balikpapan': 1450, 'Balikpapan-Jakarta': 1450,
+            'Jakarta-Surabaya': 780, 'Surabaya-Jakarta': 780,
+            'Jakarta-Makassar': 1650, 'Makassar-Jakarta': 1650,
+            'Jakarta-Medan': 1900, 'Medan-Jakarta': 1900,
+            'Jakarta-Sorong': 2900, 'Sorong-Jakarta': 2900,
+            'Surabaya-Balikpapan': 950, 'Balikpapan-Surabaya': 950,
+            'Surabaya-Makassar': 880, 'Makassar-Surabaya': 880,
+            'Surabaya-Medan': 2500, 'Medan-Surabaya': 2500,
+            'Surabaya-Sorong': 2300, 'Sorong-Surabaya': 2300,
+            'Balikpapan-Makassar': 620, 'Makassar-Balikpapan': 620,
+            'Balikpapan-Medan': 2800, 'Medan-Balikpapan': 2800,
+            'Balikpapan-Sorong': 1750, 'Sorong-Balikpapan': 1750,
+            'Makassar-Sorong': 1350, 'Sorong-Makassar': 1350,
+            'Semarang-Balikpapan': 1150, 'Semarang-Surabaya': 350,
+            'Semarang-Makassar': 1250, 'Semarang-Jakarta': 450,
+            'Semarang-Medan': 2250, 'Semarang-Sorong': 2600
+        };
+
+        function calculateCargoEstimate() {
+            const origin = document.getElementById('calc-origin').value;
+            const dest = document.getElementById('calc-dest').value;
+            const mode = document.querySelector('input[name="serviceMode"]:checked').value;
+            const weight = parseFloat(document.getElementById('calc-weight').value) || 25;
+            const length = parseFloat(document.getElementById('dim-length').value) || 8;
+            const width = parseFloat(document.getElementById('dim-width').value) || 3;
+            const height = parseFloat(document.getElementById('dim-height').value) || 3;
+
+            // Update badge berat
+            document.getElementById('weight-badge').textContent = `${weight} Ton`;
+
+            // Cek Over-Dimension
+            const isOversize = length > 12 || width > 3.0 || height > 3.5;
+            const oversizeWarn = document.getElementById('oversize-warning');
+            if (isOversize) {
+                oversizeWarn.classList.remove('hidden');
+            } else {
+                oversizeWarn.classList.add('hidden');
+            }
+
+            // Hitung jarak simulasi
+            let distance = 350; // default dalam kota/provinsi dekat
+            if (origin !== dest) {
+                distance = cityDistances[`${origin}-${dest}`] || 1300;
+            }
+
+            // Tarif dasar per Ton per Km + biaya mobilisasi
+            let rateMultiplier = 1850;
+            let baseMobilization = 12000000;
+            let modeLabel = 'Darat / Lowbed Trailer';
+            let etaText = `${Math.max(2, Math.ceil(distance / 320))} - ${Math.max(4, Math.ceil(distance / 250))} Hari Kerja`;
+
+            if (mode === 'laut') {
+                rateMultiplier = 1350;
+                baseMobilization = 18500000;
+                modeLabel = 'Laut / Kapal LCT & Roro';
+                etaText = `${Math.max(4, Math.ceil(distance / 280))} - ${Math.max(6, Math.ceil(distance / 210))} Hari Kerja`;
+            } else if (mode === 'udara') {
+                rateMultiplier = 9500;
+                baseMobilization = 45000000;
+                modeLabel = 'Udara / Heavy Cargo Charter';
+                etaText = '1 - 2 Hari Kerja (Express)';
+            }
+
+            const volume = (length * width * height).toFixed(1);
+            const oversizeSurcharge = isOversize ? 8500000 : 0;
+            let totalCost = baseMobilization + (weight * distance * rateMultiplier) + oversizeSurcharge;
+            // Pembulatan ke ratusan ribu terdekat
+            totalCost = Math.round(totalCost / 100000) * 100000;
+
+            // Rekomendasi armada otomatis
+            let fleetRec = 'Tronton Flatbed (30 Ton)';
+            if (mode === 'laut') {
+                fleetRec = weight > 60 ? 'Kapal LCT 1.500 - 2.500 DWT' : 'Kapal Roro / LCT 1.000 DWT';
+            } else if (mode === 'udara') {
+                fleetRec = 'Boeing 737-800BCF / Antonov Charter';
+            } else {
+                if (weight > 80) fleetRec = 'Multi-Axle Hydraulic Modular';
+                else if (weight > 45) fleetRec = 'Lowbed Trailer 4 Axle (80 Ton)';
+                else if (weight > 25) fleetRec = 'Lowbed Trailer 3 Axle (40 Ton)';
+            }
+
+            // Render ke UI
+            document.getElementById('res-route').innerHTML = `${origin} &rarr; ${dest}`;
+            document.getElementById('res-mode').textContent = modeLabel;
+            document.getElementById('res-specs').innerHTML = `${weight} Ton (${volume} m&sup3;)`;
+            document.getElementById('res-fleet').textContent = fleetRec;
+            document.getElementById('res-eta').textContent = etaText;
+            document.getElementById('res-price').textContent = 'Rp ' + totalCost.toLocaleString('id-ID');
+        }
+
+        // Event listener real-time pada kalkulator
+        ['calc-origin', 'calc-dest', 'calc-weight', 'dim-length', 'dim-width', 'dim-height'].forEach(id => {
+            document.getElementById(id).addEventListener('input', calculateCargoEstimate);
+        });
+        document.querySelectorAll('input[name="serviceMode"]').forEach(radio => {
+            radio.addEventListener('change', calculateCargoEstimate);
+        });
+        document.getElementById('cargo-calc-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            calculateCargoEstimate();
+            showToast('Estimasi Diperbarui', 'Tarif pengiriman telah dihitung ulang sesuai spesifikasi muatan terbaru Anda.');
+        });
+
+        // Jalankan kalkulasi awal
+        calculateCargoEstimate();
+
+        // 4. Modal Request a Quote & Integrasi dari Kalkulator
+        const quoteModal = document.getElementById('quote-modal');
+        function openQuoteModal(subjectText, prefillDetails = '') {
+            document.getElementById('quote-subject').value = subjectText;
+            if (prefillDetails) {
+                document.getElementById('quote-details').value = prefillDetails;
+            }
+            quoteModal.classList.remove('hidden');
+        }
+
+        function closeQuoteModal() {
+            quoteModal.classList.add('hidden');
+        }
+
+        function bookFromCalculator() {
+            const route = document.getElementById('res-route').textContent;
+            const mode = document.getElementById('res-mode').textContent;
+            const specs = document.getElementById('res-specs').textContent;
+            const price = document.getElementById('res-price').textContent;
+            const details = `Rute: ${route}\nModa: ${mode}\nMuatan: ${specs}\nEstimasi Kalkulator: ${price}`;
+            openQuoteModal(`Penawaran Kargo (${route})`, details);
+        }
+
+        // Tutup modal jika klik di luar kotak putih
+        quoteModal.addEventListener('click', (e) => {
+            if (e.target === quoteModal) closeQuoteModal();
+        });
+
+        // 5. Submit Form Modal & Kontak dengan Notifikasi Toast
+        document.getElementById('quote-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            closeQuoteModal();
+            e.target.reset();
+            showToast('Permintaan Penawaran Diterima!', 'Tim Estimator & Engineering Nusantara Heavy Cargo akan menghubungi Anda dalam maksimal 1x30 menit.');
+        });
+
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            e.target.reset();
+            showToast('Pesan Terkirim ke Pusat Operasi', 'Terima kasih telah menghubungi kami. Spesialis logistik proyek kami segera menindaklanjuti pesan Anda.');
+        });
+
+        // Toast Helper
+        let toastTimeout;
+        function showToast(title, message) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-message').textContent = message;
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(hideToast, 6000);
+        }
+
+        function hideToast() {
+            document.getElementById('toast-notification').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
